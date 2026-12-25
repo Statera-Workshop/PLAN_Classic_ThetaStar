@@ -1,0 +1,17 @@
+{
+ "name": "nbp_theta_star",
+ "group": "NAV_N",
+ "stage": "S-run",
+ "verdict": "pass",
+ "reason": "shorter than grid A*, all solved, all segments free",
+ "metric": "path length / grid A* (lower is better)",
+ "value": 0.9537,
+ "chance": 1.0,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.0,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-26 07:10",
+ "notes": "Theta* (Nash et al. 2007), basic version with grid line-of-sight, own Python implementation; 200 maps, 0 unsolved, 0 blocked segments, best ratio 0.924, worst 1.000; 0 s CPU; seed 777"
+}
